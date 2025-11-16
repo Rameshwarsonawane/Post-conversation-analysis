@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Conversation Analysis Tool",
+  "description": "An automated tool that performs post-conversation analysis on chat messages between an AI agent and a human user, providing detailed scores and justifications for various quality metrics.",
+  "requestFramePermissions": []
+}
